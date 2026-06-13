@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Code Frog AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2d5a3d;
+            --accent: #4a9f6f;
+            --light-bg: #f5f9f7;
+            --text-dark: #1a1a1a;
+            --text-muted: #666;
+            --border: #e0e8e4;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+        .logo-frog {
+            display: inline-block;
+            margin-right: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .last-updated {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin-top: 1rem;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            padding-top: 1rem;
+        }
+
+        /* Main Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 3rem;
+            padding: 3rem 2rem;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            position: sticky;
+            top: 2rem;
+            height: fit-content;
+        }
+
+        .nav-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .nav-list {
+            list-style: none;
+        }
+
+        .nav-list li {
+            margin-bottom: 0.75rem;
+        }
+
+        .nav-list a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 0.5rem 0;
+            border-left: 3px solid transparent;
+            padding-left: 0.75rem;
+            display: block;
+            transition: all 0.2s ease;
+        }
+
+        .nav-list a:hover {
+            color: var(--accent);
+            border-left-color: var(--accent);
+        }
+
+        .nav-list a.active {
+            color: var(--accent);
+            border-left-color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* Main Content */
+        .content {
+            background: var(--white);
+        }
+
+        .intro {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+            border-left: 4px solid var(--accent);
+        }
+
+        .intro p {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        section {
+            margin-bottom: 3.5rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--light-bg);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin: 1.5rem 0 0.75rem 0;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        ul, ol {
+            margin: 1.5rem 0 1.5rem 1.5rem;
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+        }
+
+        strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            border: 1px solid var(--border);
+        }
+
+        .contact-item {
+            margin-bottom: 1rem;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-value {
+            font-size: 1rem;
+            color: var(--accent);
+            word-break: break-all;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        a:hover {
+            opacity: 0.8;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 2rem 1rem;
+            }
+
+            .sidebar {
+                position: relative;
+                top: auto;
+            }
+
+            header {
+                padding: 2rem 1rem;
+            }
+
+            .logo {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            .nav-list {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+
+            .nav-list li {
+                margin-bottom: 0;
+            }
+
+            .nav-list a {
+                font-size: 0.85rem;
+                padding: 0.4rem 0.75rem;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                border-left: none;
+            }
+        }
+
+        /* Utilities */
+        .highlight {
+            background: rgba(74, 159, 111, 0.1);
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+        }
+
+        /* Print Styles */
+        @media print {
+            header {
+                margin-bottom: 2rem;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-frog">🐸</span>Code Frog AI
+            </div>
+            <p class="tagline">Privacy Policy</p>
+            <div class="last-updated">Last Updated: June 2026</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="nav-title">Sections</div>
+            <ul class="nav-list">
+                <li><a href="#welcome">Welcome</a></li>
+                <li><a href="#information-collect">Information We Collect</a></li>
+                <li><a href="#how-we-use">How We Use Information</a></li>
+                <li><a href="#data-storage">Data Storage</a></li>
+                <li><a href="#third-party">Third-Party Services</a></li>
+                <li><a href="#cookies">Cookies</a></li>
+                <li><a href="#children-privacy">Children's Privacy</a></li>
+                <li><a href="#security">Security</a></li>
+                <li><a href="#your-rights">Your Rights</a></li>
+                <li><a href="#changes">Changes to This Policy</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <div class="intro">
+                <p>Welcome to Code Frog AI. Your privacy is important to us. This Privacy Policy explains how Code Frog AI collects, uses, and protects your information when you use our website and application.</p>
+            </div>
+
+            <section id="information-collect">
+                <h2>Information We Collect</h2>
+                <p>We may collect the following types of information:</p>
+                <ul>
+                    <li>Information you provide when using the app</li>
+                    <li>Messages and prompts submitted to the AI</li>
+                    <li>Device information such as browser type, operating system, and app version</li>
+                    <li>Usage data to improve performance and user experience</li>
+                </ul>
+            </section>
+
+            <section id="how-we-use">
+                <h2>How We Use Information</h2>
+                <p>We use collected information to:</p>
+                <ul>
+                    <li>Provide AI coding assistance and related services</li>
+                    <li>Improve app performance and features</li>
+                    <li>Maintain security and prevent misuse</li>
+                    <li>Respond to support requests</li>
+                </ul>
+            </section>
+
+            <section id="data-storage">
+                <h2>Data Storage</h2>
+                <p>Information may be processed and stored by our service providers to deliver the functionality of Code Frog AI. We take <span class="highlight">reasonable measures to protect your data</span> and implement industry-standard practices to ensure the confidentiality and integrity of your information.</p>
+            </section>
+
+            <section id="third-party">
+                <h2>Third-Party Services</h2>
+                <p>Code Frog AI may use third-party services to enhance our platform functionality, including:</p>
+                <ul>
+                    <li>AI providers</li>
+                    <li>Analytics providers</li>
+                    <li>Hosting providers</li>
+                    <li>Cloud infrastructure services</li>
+                </ul>
+                <p>These services may process data according to their own privacy policies. We encourage you to review their privacy documentation when using our services.</p>
+            </section>
+
+            <section id="cookies">
+                <h2>Cookies</h2>
+                <p>Our website may use cookies and similar technologies to improve functionality and user experience. These may include session cookies for authentication and analytical cookies to understand how users interact with our platform. You can manage cookie preferences through your browser settings.</p>
+            </section>
+
+            <section id="children-privacy">
+                <h2>Children's Privacy</h2>
+                <p>Code Frog AI is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If we become aware that we have collected such information, we will take steps to delete it promptly.</p>
+            </section>
+
+            <section id="security">
+                <h2>Security</h2>
+                <p>We implement <strong>reasonable security measures</strong> to protect user information from unauthorized access, alteration, disclosure, or destruction. However, it is important to understand that no internet transmission or electronic storage method is completely secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+            </section>
+
+            <section id="your-rights">
+                <h2>Your Rights</h2>
+                <p>Depending on your location, you may have certain rights regarding your personal data, including:</p>
+                <ul>
+                    <li><strong>Right of Access:</strong> You may request access to the personal data we hold about you</li>
+                    <li><strong>Right of Correction:</strong> You may request correction of inaccurate or incomplete data</li>
+                    <li><strong>Right of Deletion:</strong> You may request deletion of your personal data</li>
+                    <li><strong>Right of Restriction:</strong> You may request restriction of processing in certain circumstances</li>
+                    <li><strong>Right to Data Portability:</strong> You may request your data in a portable format</li>
+                </ul>
+                <p>To exercise any of these rights, please contact us using the information provided in the Contact Us section below.</p>
+            </section>
+
+            <section id="changes">
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or applicable law. When we make material changes, we will update the "Last Updated" date at the top of this page and notify you as appropriate. Your continued use of Code Frog AI following any changes constitutes your acceptance of the updated Privacy Policy.</p>
+            </section>
+
+            <section id="contact" class="contact-section">
+                <h2>Contact Us</h2>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please don't hesitate to reach out:</p>
+                
+                <div class="contact-item">
+                    <span class="contact-label">📧 Email</span>
+                    <span class="contact-value"><a href="mailto:babitaself0@gmail.com">babitaself0@gmail.com</a></span>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">🌐 Website</span>
+                    <span class="contact-value"><a href="https://gentle-spirit-weave.lovable.app" target="_blank">https://gentle-spirit-weave.lovable.app</a></span>
+                </div>
+
+                <p style="margin-top: 1.5rem; font-size: 0.95rem; color: var(--text-muted);">We are committed to addressing your privacy concerns and will respond to requests in a timely manner.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Code Frog AI. All rights reserved. | <a href="#" style="color: inherit; opacity: 0.8;">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth navigation highlighting
+        const navLinks = document.querySelectorAll('.nav-list a');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                navLinks.forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+
+        // Set active link on page load
+        function updateActiveLink() {
+            const sections = document.querySelectorAll('section');
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveLink);
+        updateActiveLink();
+    </script>
+</body>
+</html>
